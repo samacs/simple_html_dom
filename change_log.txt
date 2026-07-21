@@ -2,6 +2,8 @@
 [Updates - add some ability to insert and create nodes.]
 [1: add ability to search the "noise" array]
 
+added html file to your devices
+
 [PHP Simple HTML Dom version 1.5 released.]
 1: Memory leak fixed!
 2: Added support for detecting the source html character set.  This is used to convert characters when plaintext is requested.
